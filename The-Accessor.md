@@ -57,9 +57,7 @@ $accessor = new DirectAccessor(
 );
 
 $doc = new \Whatever\Entity\Document();
-
-// initializing the entry point (every FSM must have one initial state)
-$accessor->setInitialState($doc);
+$doc->setState('s1');
 
 if ($accessor->isInitialState($doc)) {
   printf('The object is in the INITIAL state%s', PHP_EOL);
