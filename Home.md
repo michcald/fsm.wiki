@@ -12,6 +12,8 @@ You can use this library for creating:
 
 [The Stateful Entity](The Stateful Entity)
 
+[The Model](The Model)
+
 [Customization](Customization)
 
 ## Examples
