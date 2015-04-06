@@ -10,6 +10,8 @@ You can use this library for creating:
 
 [Components](Components)
 
+[The Stateful Entity](The Stateful Entity)
+
 [Customization](Customization)
 
 ## Examples
