@@ -1,5 +1,3 @@
-# FSM
-
 A [Finite State Machine](http://en.wikipedia.org/wiki/Finite-state_machine) (FSM) implementation for PHP.
 
 You can use this library for creating:
