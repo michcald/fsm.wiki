@@ -14,6 +14,8 @@ You can use this library for creating:
 
 [The Model](The Model)
 
+[The Validator](The Validator)
+
 [Customization](Customization)
 
 ## Examples
