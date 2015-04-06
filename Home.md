@@ -16,6 +16,8 @@ You can use this library for creating:
 
 [The Validator](The Validator)
 
+[The Accessor](The Accessor)
+
 [Customization](Customization)
 
 ## Examples
