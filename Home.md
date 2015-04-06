@@ -4,11 +4,9 @@ You can use this library for creating:
 * [DFA](http://en.wikipedia.org/wiki/Deterministic_finite_automaton) - Deterministic Finite Automaton
 * [NFA](http://en.wikipedia.org/wiki/Nondeterministic_finite_automaton) - Nondeterministic Finite Automaton
 
-## Pages
-
 [Installation](Installation)
 
-[Components](Components)
+## Components
 
 [The Stateful Entity](The Stateful Entity)
 
@@ -17,6 +15,8 @@ You can use this library for creating:
 [The Validator](The Validator)
 
 [The Accessor](The Accessor)
+
+## Other
 
 [Customization](Customization)
 
