@@ -71,3 +71,21 @@ class InitialStateCannotBeAlsoFinalAssert implements AssertInterface
 ### NFA and DFA Asserts
 
 You can find two extra composite asserts for validating an FSM as a NFA or DFA. These asserts are actually using other asserts.
+
+#### DFA
+
+You can use the assert `\Michcald\Fsm\Validator\Assert\DfaAssert` which uses the following asserts:
+
+* `\Michcald\Fsm\Validator\Assert\NoDuplicateStatesAssert`
+* `\Michcald\Fsm\Validator\Assert\NoDuplicateTransitionNamesAssert`
+* `\Michcald\Fsm\Validator\Assert\NoTransitionWithUndefinedStatesAssert`
+* `\Michcald\Fsm\Validator\Assert\OneInitialStateAssert`
+
+#### NFA
+
+You can use the assert `\Michcald\Fsm\Validator\Assert\NfaAssert` which uses the following asserts:
+
+* `\Michcald\Fsm\Validator\Assert\NoDuplicateStatesAssert`
+* `\Michcald\Fsm\Validator\Assert\NoDuplicateTransitionNamesAssert`
+* `\Michcald\Fsm\Validator\Assert\NoTransitionWithUndefinedStatesAssert`
+* `\Michcald\Fsm\Validator\Assert\AtLeastOneInitialStateAssert`
